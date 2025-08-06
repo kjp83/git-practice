@@ -12,7 +12,7 @@ struct ContentView: View {
         VStack {
             
             Text("change 1!")
-            
+            Image("change")
             
             
                     }//end of VStack
