@@ -13,6 +13,14 @@ struct ContentView: View {
             
             Text("change 1!")
             Image("change")
+               Text("change3")
+                
+                
+                
+                
+                
+                
+                
             
             
                     }//end of VStack
